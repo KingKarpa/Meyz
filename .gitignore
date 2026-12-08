@@ -1,0 +1,40 @@
+# Node
+node_modules/
+dist/
+*.tsbuildinfo
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Rust / Tauri
+src-tauri/target/
+target/
+
+# Databases (never commit local data)
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Tooling and local config
+.ai-jail
+*.code-workspace
+.claude/settings.local.json
+
+# Windows metadata
+*:Zone.Identifier
+
+# Editors and OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# Env and logs
+.env
+.env.*
+!.env.example
+*.log
