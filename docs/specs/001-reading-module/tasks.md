@@ -23,7 +23,7 @@ Atomic, ordered checklist for [spec 001](spec.md), implemented as described in [
 - [x] **0.7** Save the plan as `docs/specs/001-reading-module/` (`spec.md`, `plan.md`, `tasks.md`).
 - [x] **0.8** `docs/guides/contributing.md`: trunk-based workflow, branch names, commit convention with emojis, PR checklist, release process.
 - [x] **0.9** Local prerequisites: git identity (`user.name`, `user.email`), GitHub CLI (`gh`) installed and authenticated (`gh auth login`).
-- [ ] **0.10** Public GitHub repository `KingKarpa/Meyz` created by the owner (initial commit with MIT `LICENSE`), local `main` tracking `origin/main`; settings: squash merge only with PR title as default message, auto-delete head branches.
+- [x] **0.10** Public GitHub repository `KingKarpa/Meyz` created by the owner (initial commit with MIT `LICENSE`), local `main` tracking `origin/main`; settings: squash merge only with PR title as default message, auto-delete head branches.
 - [ ] **0.11** `.github/pull_request_template.md` (what, why, task, how tested, checklist).
 - [x] **0.12** Reorganize `docs/` into `architecture/`, `decisions/`, `domain/`, `guides/`, `specs/` and update all references.
 - [x] **0.13** Testing strategy: `docs/guides/testing.md` (test-first order per layer, acceptance-criteria traceability, coverage thresholds, checkpoints), numbered acceptance criteria in `spec.md`, rules in `AGENTS.md` and `docs/guides/contributing.md`.
