@@ -12,7 +12,9 @@ Repositories run SQL against SQLite. In the app this goes through the Tauri SQL 
 - Repositories depend on a small **`SqlDatabase` port** in `src/shared/database/` that executes statements and selects rows. They never use the Tauri plugin directly.
 - Two adapters implement it:
   - **`TauriSqlDatabase`** (Tauri SQL plugin) in the app;
-  - **`BetterSqliteDatabase`** (better-sqlite3) in integration tests, which applies the app's migration files in order.
+  - **`BetterSqliteDatabase`** (better-sqlite3) in integration tests.
+
+  Both adapters only execute SQL. Migrations are applied outside them: in the app, by the Tauri SQL plugin when the database is loaded; in tests, by a helper (`createTestDatabase()`) that creates an in-memory database, wraps it in a `BetterSqliteDatabase` and applies the app's migration files in order.
 - SQL uses **`?` positional placeholders**, supported by both the plugin (sqlx) and better-sqlite3.
 
 The port's exact shape is defined when it is implemented (spec 001, task 5.3) and described in `docs/architecture/database.md`.
