@@ -5,6 +5,8 @@
 
 ## Context
 
+_Decided during the initial planning (November 2026); recorded as an ADR on the date above._
+
 Meyz is a personal desktop app for tracking habits. It must work offline, keep its data in a local file, run on Linux / WSL2 first and build for Windows later. It is maintained by one person, so the stack should be small, well documented and testable without a running app.
 
 ## Decision

@@ -5,6 +5,8 @@
 
 ## Context
 
+_Decided during the initial planning (November 2026); recorded as an ADR on the date above._
+
 Reading goals (pages, minutes, books or reading days per day, week, month or year) change over time. Past periods are shown as goal progress and adherence history. If a goal were edited in place, changing a target would rewrite whether past periods were met.
 
 ## Decision

@@ -5,6 +5,8 @@
 
 ## Context
 
+_Decided during the initial planning (November 2026); recorded as an ADR on the date above._
+
 Habits are tracked per calendar day: a session belongs to "the day I read", whatever the time or time zone. Streaks, goal periods and the heatmap all group data by day, week, month and year, so the meaning of a date and of a week must be unambiguous.
 
 ## Decision

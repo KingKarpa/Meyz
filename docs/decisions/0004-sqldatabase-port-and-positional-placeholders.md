@@ -5,6 +5,8 @@
 
 ## Context
 
+_Decided during the initial planning (November 2026); recorded as an ADR on the date above._
+
 Repositories run SQL against SQLite. In the app this goes through the Tauri SQL plugin, which only works inside a running Tauri app. Repositories and migrations still need integration tests against real SQLite, in Node, using the same migration files as the app.
 
 ## Decision

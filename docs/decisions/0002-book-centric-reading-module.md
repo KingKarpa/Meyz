@@ -5,6 +5,8 @@
 
 ## Context
 
+_Decided during the initial planning (November 2026); recorded as an ADR on the date above._
+
 Reading is the first habit area. Meyz will later track other habits (gym, study, …), which raises the question of modeling reading in its own terms or as one case of a generic "activity".
 
 ## Decision
