@@ -33,7 +33,7 @@ Planned documents (created by the tasks of spec 001):
 
 - `architecture/database.md`: schema, migrations, database location.
 - `architecture/ui/theming.md`, `icons.md`, `widgets.md`.
-- `decisions/0000-template.md` and ADRs `0001`–`0008`.
+- ADRs `0006`–`0008` in `decisions/`.
 - `guides/development.md`: environment setup (WSL2/Linux) and scripts.
 
 ## Conventions
