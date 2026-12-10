@@ -17,7 +17,7 @@ Atomic, ordered checklist for [spec 001](spec.md), implemented as described in [
 - [x] **0.1** `.gitignore` (node, Rust target, `*.db`, `.ai-jail`, `*.code-workspace`, `.claude/settings.local.json`), `.gitattributes` (`* text=auto eol=lf` + binary types such as `*.png`, `*.ico`, `*.icns`), `.editorconfig` (LF, UTF-8, final newline); delete the stray `*:Zone.Identifier` file. Minimal `README.md`: title `# Meyz`, right below it the quote block `> Become who you aspire to be.`, a one-line description and a link to `docs/`. (`LICENSE` MIT already exists from the GitHub initial commit.) Delivered as the first PR, `🎉 chore: bootstrap repository`, from branch `chore/0.1-bootstrap-repository`. *Done: clean `git status` after first commit.*
 - [x] **0.2** Translate the original architecture spec to English; create `docs/README.md` (doc index) and `docs/backlog.md`.
 - [x] **0.3** `docs/architecture/overview.md`: architecture adapted from the original spec (goal, stack, layers, dependency rule, TS↔Rust boundary, persistence, conventions, roadmap).
-- [ ] **0.4** ADRs in `docs/decisions/` (`0000-template.md` + 0001 stack, 0002 book-centric reading module, 0003 local-date strings & week start, 0004 SqlDatabase port & placeholders, 0005 goals with validity ranges).
+- [x] **0.4** ADRs in `docs/decisions/` (`0000-template.md` + 0001 stack, 0002 book-centric reading module, 0003 local-date strings & week start, 0004 SqlDatabase port & placeholders, 0005 goals with validity ranges).
 - [x] **0.5** `docs/domain/reading.md`: glossary, entities, invariants, derived calculations.
 - [x] **0.6** `AGENTS.md` (project summary, rules, conventions) + `CLAUDE.md` importing it.
 - [x] **0.7** Save the plan as `docs/specs/001-reading-module/` (`spec.md`, `plan.md`, `tasks.md`).
