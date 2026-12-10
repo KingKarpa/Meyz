@@ -13,8 +13,8 @@ Meyz is a personal desktop app for tracking habits. It must work offline, keep i
 
 - **Desktop shell:** Tauri 2.
 - **Interface:** React + TypeScript, built with Vite.
-- **Styling and components:** Tailwind CSS + shadcn/ui, styled only through design tokens.
-- **Icons:** Lucide, behind a semantic icon layer. **Charts:** Recharts.
+- **Styling and components:** Tailwind CSS + shadcn/ui, styled only through design tokens (token model and themes: ADR 0006, planned in task 7.1).
+- **Icons:** Lucide, behind a semantic icon layer (icon packs: ADR 0008, planned in task 7.1). **Charts:** Recharts.
 - **Data:** SQLite as the single source of truth, accessed from TypeScript through the Tauri SQL plugin.
 - **UI data fetching and caching:** TanStack Query.
 - **Tests:** Vitest + React Testing Library for TypeScript; `cargo test` for Rust.
