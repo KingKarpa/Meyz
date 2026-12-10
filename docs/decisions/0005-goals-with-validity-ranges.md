@@ -16,6 +16,11 @@ Reading goals (pages, minutes, books or reading days per day, week, month or yea
 
 Full rules: [../domain/reading.md](../domain/reading.md#reading-goal).
 
+## Alternatives considered
+
+- **Editing the goal in place:** rejected. A new target would be applied to past periods too, rewriting whether they were met.
+- **Storing each period's result (met or not) when the period ends:** rejected. It stores derived values, which the architecture avoids, and the stored results would go stale when past sessions are edited or deleted.
+
 ## Consequences
 
 - History keeps its original meaning: past periods are judged against the goal that applied to them.

@@ -14,6 +14,12 @@ Habits are tracked per calendar day: a session belongs to "the day I read", what
 - **Weeks start on Monday** (ISO weeks) for goal periods, stats and the heatmap.
 - "Today" comes from an injected clock, never read directly, so date logic is testable.
 
+## Alternatives considered
+
+- **Storing timestamps (with time zone or as UTC) and deriving the day when needed:** rejected. The derived day depends on the time zone in use, so a session could move to another day after travel or a daylight saving change, silently changing streaks and goal results.
+- **JavaScript `Date` objects in the domain:** rejected. `Date` always carries a time and the local time zone, which is the ambiguity this decision avoids.
+- **Weeks starting on Sunday:** rejected for now. Monday-first (ISO 8601) is a standard and keeps weeks consistent across goals, stats and the heatmap. A configurable start remains possible later.
+
 ## Consequences
 
 - A day never shifts when the time zone or daylight saving time changes, and `YYYY-MM-DD` strings sort and compare correctly in SQL and in TypeScript.
